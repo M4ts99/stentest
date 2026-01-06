@@ -1,0 +1,366 @@
+[
+    {
+        "id": "root",
+        "text": "Findet das Business hauptsächlich online statt?",
+        "yes": "digital",
+        "no": "physical"
+    },
+    {
+        "id": "digital",
+        "text": "Richtet sich das Angebot an Firmen (B2B)?",
+        "yes": "dig_b2b",
+        "no": "dig_b2c"
+    },
+    {
+        "id": "dig_b2b",
+        "text": "Geht es um Software (SaaS)?",
+        "yes": "dig_b2b_saas",
+        "no": "dig_b2b_service"
+    },
+    {
+        "id": "dig_b2b_saas",
+        "text": "Hilft es beim Verkauf oder Marketing?",
+        "yes": "dig_b2b_saas_mar",
+        "no": "dig_b2b_saas_ops"
+    },
+    {
+        "id": "dig_b2b_saas_mar",
+        "text": "Geht es um Social Media?",
+        "yes": "dig_b2b_saas_mar_sm",
+        "no": "dig_b2b_saas_mar_seo"
+    },
+    {
+        "id": "dig_b2b_saas_mar_sm",
+        "text": "Ist es für Video-Content?",
+        "yes": "dig_b2b_saas_mar_sm_vid",
+        "no": "dig_b2b_saas_mar_sm_text"
+    },
+    {
+        "id": "dig_b2b_saas_mar_sm_vid",
+        "text": "Speziell für Kurzvideos (TikTok/Reels)?",
+        "yes": "dig_b2b_saas_mar_sm_vid_short",
+        "no": "res_vid_editor_saas"
+    },
+    {
+        "id": "dig_b2b_saas_mar_sm_vid_short",
+        "text": "Nutzt es KI zur Skript-Erstellung?",
+        "yes": "res_ai_script_gen",
+        "no": "res_short_vid_scheduler"
+    },
+    {
+        "id": "dig_b2b_saas_mar_sm_text",
+        "text": "Ist es für LinkedIn?",
+        "yes": "res_linkedin_automation",
+        "no": "res_twitter_ghostwriter_tool"
+    },
+    {
+        "id": "dig_b2b_saas_mar_seo",
+        "text": "Geht es um Backlinks?",
+        "yes": "res_backlink_tracker",
+        "no": "dig_b2b_saas_mar_seo_content"
+    },
+    {
+        "id": "dig_b2b_saas_mar_seo_content",
+        "text": "Analysiert es die Konkurrenz?",
+        "yes": "res_seo_competitor_tool",
+        "no": "res_ai_blog_writer"
+    },
+    {
+        "id": "dig_b2b_saas_ops",
+        "text": "Geht es um Finanzen?",
+        "yes": "dig_b2b_saas_ops_fin",
+        "no": "dig_b2b_saas_ops_hr"
+    },
+    {
+        "id": "dig_b2b_saas_ops_fin",
+        "text": "Ist es für Krypto-Unternehmen?",
+        "yes": "res_crypto_accounting",
+        "no": "res_b2b_invoicing_tool"
+    },
+    {
+        "id": "dig_b2b_saas_ops_hr",
+        "text": "Geht es um Remote-Teams?",
+        "yes": "res_remote_culture_tool",
+        "no": "res_applicant_tracking_system"
+    },
+    {
+        "id": "dig_b2c",
+        "text": "Ist es Unterhaltung?",
+        "yes": "dig_b2c_ent",
+        "no": "dig_b2c_util"
+    },
+    {
+        "id": "dig_b2c_ent",
+        "text": "Ist es ein Spiel?",
+        "yes": "dig_b2c_game",
+        "no": "dig_b2c_media"
+    },
+    {
+        "id": "dig_b2c_game",
+        "text": "Ist es ein Puzzle-Spiel?",
+        "yes": "dig_b2c_game_puzzle",
+        "no": "dig_b2c_game_action"
+    },
+    {
+        "id": "dig_b2c_game_puzzle",
+        "text": "Hat es eine Story-Komponente?",
+        "yes": "res_narrative_puzzle",
+        "no": "res_match3_clone"
+    },
+    {
+        "id": "dig_b2c_game_action",
+        "text": "Ist es ein Multiplayer-Spiel?",
+        "yes": "res_battle_royale_indie",
+        "no": "res_platformer_roguelike"
+    },
+    {
+        "id": "dig_b2c_util",
+        "text": "Geht es um Gesundheit?",
+        "yes": "dig_b2c_util_health",
+        "no": "dig_b2c_util_learn"
+    },
+    {
+        "id": "dig_b2c_util_health",
+        "text": "Geht es um Ernährung?",
+        "yes": "dig_b2c_util_health_diet",
+        "no": "res_meditation_app"
+    },
+    {
+        "id": "dig_b2c_util_health_diet",
+        "text": "Ist es für eine spezielle Diät (Keto/Vegan)?",
+        "yes": "res_niche_diet_tracker",
+        "no": "res_calorie_counter_ai"
+    },
+    {
+        "id": "physical",
+        "text": "Verkaufst du ein physisches Produkt?",
+        "yes": "phy_prod",
+        "no": "phy_serv"
+    },
+    {
+        "id": "phy_prod",
+        "text": "Ist es etwas zum Essen oder Trinken?",
+        "yes": "phy_food",
+        "no": "phy_stuff"
+    },
+    {
+        "id": "phy_food",
+        "text": "Ist es ein Getränk?",
+        "yes": "phy_drink",
+        "no": "phy_eat"
+    },
+    {
+        "id": "phy_drink",
+        "text": "Ist es gesundheitsfördernd?",
+        "yes": "phy_drink_health",
+        "no": "res_craft_beer"
+    },
+    {
+        "id": "phy_drink_health",
+        "text": "Ist es fermentiert (Kombucha/Kefir)?",
+        "yes": "res_premium_kombucha",
+        "no": "res_nootropic_drink"
+    },
+    {
+        "id": "phy_stuff",
+        "text": "Ist es für das Zuhause?",
+        "yes": "phy_stuff_home",
+        "no": "phy_stuff_wear"
+    },
+    {
+        "id": "phy_stuff_home",
+        "text": "Ist es Dekoration?",
+        "yes": "res_3d_printed_decor",
+        "no": "res_modular_furniture"
+    },
+    {
+        "id": "phy_stuff_wear",
+        "text": "Ist es Schmuck?",
+        "yes": "res_recycled_ocean_plastic_jewelry",
+        "no": "res_sustainable_streetwear"
+    },
+    {
+        "id": "phy_serv",
+        "text": "Muss man vor Ort sein?",
+        "yes": "serv_local",
+        "no": "serv_remote"
+    },
+    {
+        "id": "serv_local",
+        "text": "Hat es mit Tieren zu tun?",
+        "yes": "serv_local_pets",
+        "no": "serv_local_human"
+    },
+    {
+        "id": "serv_local_pets",
+        "text": "Ist es Gassi-Service?",
+        "yes": "res_dog_walker",
+        "no": "res_pet_photography"
+    },
+    {
+        "id": "serv_local_human",
+        "text": "Geht es um Wellness?",
+        "yes": "res_mobile_massage",
+        "no": "res_personal_organizer"
+    },
+    {
+        "id": "res_ai_script_gen",
+        "text": "KI-Skript-Generator für TikTok & Reels",
+        "isResult": true
+    },
+    {
+        "id": "res_short_vid_scheduler",
+        "text": "Social Media Scheduler für Kurzvideos",
+        "isResult": true
+    },
+    {
+        "id": "res_vid_editor_saas",
+        "text": "Browser-basierter Video Editor",
+        "isResult": true
+    },
+    {
+        "id": "res_linkedin_automation",
+        "text": "LinkedIn Lead-Gen Automatisierung",
+        "isResult": true
+    },
+    {
+        "id": "res_twitter_ghostwriter_tool",
+        "text": "KI-Ghostwriter für Twitter/X",
+        "isResult": true
+    },
+    {
+        "id": "res_backlink_tracker",
+        "text": "Backlink-Monitoring Tool",
+        "isResult": true
+    },
+    {
+        "id": "res_seo_competitor_tool",
+        "text": "SEO-Konkurrenz-Analyse Plattform",
+        "isResult": true
+    },
+    {
+        "id": "res_ai_blog_writer",
+        "text": "KI-Content-Schreiber für Nischenblogs",
+        "isResult": true
+    },
+    {
+        "id": "res_crypto_accounting",
+        "text": "Krypto-Buchhaltung für Firmen",
+        "isResult": true
+    },
+    {
+        "id": "res_b2b_invoicing_tool",
+        "text": "Automatisierte Rechnungsstellung",
+        "isResult": true
+    },
+    {
+        "id": "res_remote_culture_tool",
+        "text": "Teambuilding-Plattform für Remote-Teams",
+        "isResult": true
+    },
+    {
+        "id": "res_applicant_tracking_system",
+        "text": "Nischen-Recruiting System",
+        "isResult": true
+    },
+    {
+        "id": "res_narrative_puzzle",
+        "text": "Story-basiertes Indie Puzzle Game",
+        "isResult": true
+    },
+    {
+        "id": "res_match3_clone",
+        "text": "Match-3 Game mit Meta-Game",
+        "isResult": true
+    },
+    {
+        "id": "res_battle_royale_indie",
+        "text": "Nischen Battle Royale Game",
+        "isResult": true
+    },
+    {
+        "id": "res_platformer_roguelike",
+        "text": "Roguelike Platformer",
+        "isResult": true
+    },
+    {
+        "id": "res_niche_diet_tracker",
+        "text": "Ernährungs-Tracker für Autoimmun-Diäten",
+        "isResult": true
+    },
+    {
+        "id": "res_calorie_counter_ai",
+        "text": "KI-Foto-Kalorienzähler",
+        "isResult": true
+    },
+    {
+        "id": "res_meditation_app",
+        "text": "Geführte Meditation für Programmierer",
+        "isResult": true
+    },
+    {
+        "id": "res_lang_app",
+        "text": "Sprachlern-App für ausgestorbene Sprachen",
+        "isResult": true
+    },
+    {
+        "id": "res_finance_app",
+        "text": "Finanz-App für Krypto-Einsteiger",
+        "isResult": true
+    },
+    {
+        "id": "res_craft_beer",
+        "text": "Alkoholfreies Craft Beer",
+        "isResult": true
+    },
+    {
+        "id": "res_premium_kombucha",
+        "text": "Premium Jahrgangs-Kombucha",
+        "isResult": true
+    },
+    {
+        "id": "res_nootropic_drink",
+        "text": "Nootropika-Fokus-Drink",
+        "isResult": true
+    },
+    {
+        "id": "res_3d_printed_decor",
+        "text": "3D-gedruckte Designer-Vasen",
+        "isResult": true
+    },
+    {
+        "id": "res_modular_furniture",
+        "text": "Modulare Büromöbel aus Bambus",
+        "isResult": true
+    },
+    {
+        "id": "res_recycled_ocean_plastic_jewelry",
+        "text": "Schmuck aus recyceltem Meeresplastik",
+        "isResult": true
+    },
+    {
+        "id": "res_sustainable_streetwear",
+        "text": "Fair-Trade Streetwear Brand",
+        "isResult": true
+    },
+    {
+        "id": "res_dog_walker",
+        "text": "Luxus-Gassi-Service für Großstädte",
+        "isResult": true
+    },
+    {
+        "id": "res_pet_photography",
+        "text": "Professionelle Haustier-Fotografie",
+        "isResult": true
+    },
+    {
+        "id": "res_mobile_massage",
+        "text": "Mobile Massage für Büroangestellte",
+        "isResult": true
+    },
+    {
+        "id": "res_personal_organizer",
+        "text": "Profi-Aufräumer für Messie-Wohnungen",
+        "isResult": true
+    }
+]
